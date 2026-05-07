@@ -106,7 +106,7 @@ This project demonstrates how SQL can be used in healthcare analytics to:
 ---
 
 ## Credits
-This project was created as part of a guided SQL learning exercise and enhanced through independent analysis and problem-solving.
+This project was completed as part of the Maven Analytics guided SQL learning track. Special thanks to Maven Analytics for providing a well-structured and practical hands-on project..
 
 ---
 
